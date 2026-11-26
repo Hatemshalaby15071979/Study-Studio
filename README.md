@@ -1,4 +1,6 @@
 <div align="center">
+  
+<img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
 
 # Study Studio
 
@@ -10,6 +12,11 @@
 **A private AI tutor that runs on your own computer.** Local inference is the default and no data leaves the device unless you explicitly enable a hosted provider (OpenAI / OpenRouter) — then the text you submit is sent to that provider under its terms.
 
 </div>
+
+<p float="left">
+  <strong>Study Studio 0.2.1</strong><br>
+  <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
+</p>
 
 ## What it is
 
