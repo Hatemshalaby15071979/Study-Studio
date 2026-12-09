@@ -7,12 +7,12 @@
 
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/Study-Studio/actions/workflows/cargo%20in%20/apps/desktop/src-tauri%20for%20reqwest%20-%20Update%20#1766496128/badge.svg)](https://github.com/Hatemshalaby15071979/Study-Studio/actions)
+[![CI](https://github.com/Hatemshalaby15071979/Study-Studio/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Study-Studio/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Study-Studio)](https://github.com/Hatemshalaby15071979/Study-Studio/commits/main)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-07))
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `84572be` (2026-12-07); TypeScript.*
+*Measured 2026-12-10 — CI **success**; head `d579de1` (2026-12-09); TypeScript.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
