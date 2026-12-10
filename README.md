@@ -35,7 +35,7 @@
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
-## What it is
+## What this is and why it's here
 
 Study Studio is a desktop and browser app that turns any topic into a **lesson,
 a quiz, a glossary, and a bilingual podcast script**. It uses an AI model that
